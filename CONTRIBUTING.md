@@ -18,7 +18,8 @@ Please ensure your pull request adheres to the following guidelines:
 - Start the description with a capital and end with a full stop/period.
 - Check your spelling and grammar.
 - Make sure your text editor is set to remove trailing whitespace.
-- Link to the project's GitHub repository so the stars, last-commit, and language badges can render.
+- Link to the project's public GitHub repository so the stars, last-commit, and language badges can render.
+- Make sure every link resolves before opening the pull request.
 
 Thank you for your suggestions!
 
