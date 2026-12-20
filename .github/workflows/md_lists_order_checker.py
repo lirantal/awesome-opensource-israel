@@ -22,14 +22,14 @@ def is_ordered_items(previous_item: str | None, current_item: str | None) -> boo
 # i.e. `* [my project name](https://my.project.url) my project description`
 # will return `my project name` or None if regex didn't match the above example
 def extract_project_name(line: str) -> str | None:
-    match = re.search("^\* \[(.*?)\]", line, flags=re.IGNORECASE)
+    match = re.search(r"^\* \[(.*?)\]", line, flags=re.IGNORECASE)
     return match.group(1) if match else None
 
 
 def check_lists_in_file(filename: str) -> None:
     previous_item: str | None = None
 
-    with open(filename) as fp:
+    with open(filename, encoding="utf-8") as fp:
         for idx, line in enumerate(fp, 1):
             current_item = extract_project_name(line)
             if not is_ordered_items(previous_item, current_item):
