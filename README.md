@@ -138,6 +138,7 @@ ic research to an artifact that engineers can deploy easily. ![GitHub last commi
 * [tomfi-archetypes](https://github.com/TomerFi/tomfi-archetypes) - Quickly spin up an updated Git and GitHub-ready Java project with Maven ![GitHub last commit](https://img.shields.io/github/last-commit/TomerFi/tomfi-archetypes?style=flat-square) ![GitHub top language](https://img.shields.io/github/languages/top/TomerFi/tomfi-archetypes?style=flat-square) ![GitHub stars](https://img.shields.io/github/stars/TomerFi/tomfi-archetypes?style=flat-square "GitHub stars")
 
 ### javascript
+* [12happy-cli](https://github.com/12happyhq/12happy-cli) - Check any URL from New York, Amsterdam and Tel Aviv at once with npx 12happy check, no account needed. ![GitHub last commit](https://img.shields.io/github/last-commit/12happyhq/12happy-cli?style=flat-square) ![GitHub top language](https://img.shields.io/github/languages/top/12happyhq/12happy-cli?style=flat-square)
 * [Broken-Link-Website](https://github.com/Deadlink-Hunter/Broken-Link-Website) - A tool that scans websites for broken links and reports broken links  
 ![GitHub stars](https://img.shields.io/github/stars/Deadlink-Hunter/Broken-Link-Website?style=flat-square "GitHub stars") 
 ![GitHub last commit](https://img.shields.io/github/last-commit/Deadlink-Hunter/Broken-Link-Website?style=flat-square) 
