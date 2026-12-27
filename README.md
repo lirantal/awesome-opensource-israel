@@ -175,8 +175,6 @@ ic research to an artifact that engineers can deploy easily. ![GitHub last commi
 ![GitHub stars](https://img.shields.io/github/stars/NivEz/telenode?style=flat-square "GitHub stars")
 * [WikipediaGPTPlugin](https://github.com/ShadovvBeast/WikipediaGPTPlugin) - ChatGPT Plugins that enables the model to access Wikipedia ![GitHub last commit](https://img.shields.io/github/last-commit/ShadovvBeast/WikipediaGPTPlugin?style=flat-square) ![GitHub top language](https://img.shields.io/github/languages/top/ShadovvBeast/WikipediaGPTPlugin?style=flat-square)
 
-
-
 ### objective-c
 * [react-native-navigation](https://github.com/wix/react-native-navigation) - A complete native navigation solution for React Native ![GitHub last commit](https://img.shields.io/github/last-commit/wix/react-native-navigation?style=flat-square) ![GitHub top language](https://img.shields.io/github/languages/top/wix/react-native-navigation?style=flat-square)
 ![GitHub stars](https://img.shields.io/github/stars/wix/react-native-navigation?style=flat-square)
