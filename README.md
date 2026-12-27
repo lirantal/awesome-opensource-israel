@@ -163,6 +163,7 @@ ic research to an artifact that engineers can deploy easily. ![GitHub last commi
 ![GitHub stars](https://img.shields.io/github/stars/lirantal/licenseye?style=flat-square "GitHub stars")
 * [lite-fifo](https://github.com/kleinron/lite-fifo) - Lightweight and efficient implementations of FIFO/Queue, written in pure javascript ![GitHub last commit](https://img.shields.io/github/last-commit/kleinron/lite-fifo?style=flat-square) ![GitHub top language](https://img.shields.io/github/languages/top/kleinron/lite-fifo?style=flat-square "GitHub top language")
 ![GitHub stars](https://img.shields.io/github/stars/kleinron/lite-fifo?style=flat-square "GitHub stars")
+* [live-globe](https://github.com/office212/live-globe) - Hebrew-only live 3D globe with real-time flights, ships, satellites, news and weather for Israel and the world. ![GitHub last commit](https://img.shields.io/github/last-commit/office212/live-globe?style=flat-square) ![GitHub top language](https://img.shields.io/github/languages/top/office212/live-globe?style=flat-square "GitHub top language") ![GitHub stars](https://img.shields.io/github/stars/office212/live-globe?style=flat-square "GitHub stars")
 * [Node.js best practices](https://github.com/goldbergyoni/nodebestpractices) - Over 100 Node.js patterns and practices including code examples
 ![GitHub stars](https://img.shields.io/github/stars/goldbergyoni/nodebestpractices?style=flat-square "GitHub stars")
 * [Redash-in-js](https://github.com/rluvaton/redash-in-js) - Run Query on multiple environments through Redash
@@ -174,7 +175,7 @@ ic research to an artifact that engineers can deploy easily. ![GitHub last commi
 ![GitHub stars](https://img.shields.io/github/stars/NivEz/telenode?style=flat-square "GitHub stars")
 * [WikipediaGPTPlugin](https://github.com/ShadovvBeast/WikipediaGPTPlugin) - ChatGPT Plugins that enables the model to access Wikipedia ![GitHub last commit](https://img.shields.io/github/last-commit/ShadovvBeast/WikipediaGPTPlugin?style=flat-square) ![GitHub top language](https://img.shields.io/github/languages/top/ShadovvBeast/WikipediaGPTPlugin?style=flat-square)
 
-* [live-globe](https://github.com/office212/live-globe) - Hebrew-only live 3D globe with real-time flights, ships, satellites, news and weather for Israel and the world ![GitHub last commit](https://img.shields.io/github/last-commit/office212/live-globe?style=flat-square) ![GitHub top language](https://img.shields.io/github/languages/top/office212/live-globe?style=flat-square "GitHub top language") ![GitHub stars](https://img.shields.io/github/stars/office212/live-globe?style=flat-square "GitHub stars")
+
 
 ### objective-c
 * [react-native-navigation](https://github.com/wix/react-native-navigation) - A complete native navigation solution for React Native ![GitHub last commit](https://img.shields.io/github/last-commit/wix/react-native-navigation?style=flat-square) ![GitHub top language](https://img.shields.io/github/languages/top/wix/react-native-navigation?style=flat-square)
